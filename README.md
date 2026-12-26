@@ -38,6 +38,7 @@ This repository documents my progress as I explore Python through daily coding e
 | Day 07 | Hangman | ✅ |
 | Day 08 | Function Parameters & Caesar Cipher | ✅ |
 | Day 09 | Dictionaries, Nesting & The Secret Auction | ✅ |
+| Day 10 | Dictionaries, Nesting & The Secret Auction | ✅ |
 | ... | ...| ... |
 | Day 100 | Final Project | 🎯 |
 
