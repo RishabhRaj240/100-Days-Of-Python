@@ -32,8 +32,10 @@ This repository documents my progress as I explore Python through daily coding e
 | Day 01 | Variables in Python | ✅ |
 | Day 02 | Data Types & How to Manipulate Strings | ✅ |
 | Day 03 | Conrol Flow & Logical Operators| ✅ |
-| Day 04 | Randomisation & Python Lists |  ✅ |
-| ... | ... | ... |
+| Day 04 | Randomisation & Python Lists | ✅ |
+| Day 05 | Python Loops | ✅ |
+| Day 06 | Python Functions & Karel | ✅ |
+| ... | ...| ... |
 | Day 100 | Final Project | 🎯 |
 
 ## 🛠️ Technologies Used
