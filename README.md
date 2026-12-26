@@ -40,7 +40,7 @@ This repository documents my progress as I explore Python through daily coding e
 | Day 09 | Dictionaries, Nesting & The Secret Auction | ✅ |
 | Day 10 | Functions with Outputs | ✅ |
 | Day 11 | The Blackjack Capstone Project | ✅ |
-| Day 12 | The Blackjack Capstone Project | ✅ |
+| Day 12 |Scope & Number Guessing Game | ✅ |
 | ... | ...| ... |
 | Day 100 | Final Project | 🎯 |
 
