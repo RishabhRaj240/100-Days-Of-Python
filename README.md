@@ -37,7 +37,7 @@ This repository documents my progress as I explore Python through daily coding e
 | Day 06 | Python Functions & Karel | ✅ |
 | Day 07 | Hangman | ✅ |
 | Day 08 | Function Parameters & Caesar Cipher | ✅ |
-| Day 09 | Function Parameters & Caesar Cipher | ✅ |
+| Day 09 | Dictionaries, Nesting & The Secret Auction | ✅ |
 | ... | ...| ... |
 | Day 100 | Final Project | 🎯 |
 
