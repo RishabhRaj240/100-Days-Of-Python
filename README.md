@@ -39,6 +39,7 @@ This repository documents my progress as I explore Python through daily coding e
 | Day 08 | Function Parameters & Caesar Cipher | ✅ |
 | Day 09 | Dictionaries, Nesting & The Secret Auction | ✅ |
 | Day 10 | Functions with Outputs | ✅ |
+| Day 11 | Functions with Outputs | ✅ |
 | ... | ...| ... |
 | Day 100 | Final Project | 🎯 |
 
