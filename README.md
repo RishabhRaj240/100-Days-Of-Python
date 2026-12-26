@@ -29,8 +29,8 @@ This repository documents my progress as I explore Python through daily coding e
 
 | Day | Topics / Projects | Status |
 |:---:|---|:---:|
-| Day 01 | Coming Soon | ⏳ |
-| Day 02 | Coming Soon | ⏳ |
+| Day 01 | Variables in Python |
+| Day 02 | Data Types & How to Manipulate Strings |
 | Day 03 | Coming Soon | ⏳ |
 | ... | ... | ... |
 | Day 100 | Final Project | 🎯 |
